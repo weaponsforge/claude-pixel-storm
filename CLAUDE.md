@@ -4,20 +4,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Running the Game
 
-Open `shooter.html` directly in a browser — no server, build step, or dependencies required. Works from `file://`.
+Open `index.html` directly in a browser — no server, build step, or dependencies required. Works from `file://`.
 
 ```bash
 # Windows — open in default browser
-start shooter.html
+start index.html
 ```
 
 To test changes, save the file and refresh the browser tab. There is no hot-reload.
 
 ## Repository Structure
 
-This is a **no-dependency, single-file browser game** project. All game logic, rendering, audio, and styles live inside `shooter.html` as inline `<script>` and `<style>` blocks. There is no bundler, no npm, no modules (`import`/`export` are intentionally avoided since they require a server for `file://`).
+This is a **no-dependency, single-file browser game** project. All game logic, rendering, audio, and styles live inside `index.html` as inline `<script>` and `<style>` blocks. There is no bundler, no npm, no modules (`import`/`export` are intentionally avoided since they require a server for `file://`).
 
-## Architecture of `shooter.html`
+## Architecture of `index.html`
 
 The file is organized into named sections with `// ====` banner comments. Read order matches dependency order:
 
@@ -116,9 +116,17 @@ Commit convention: `type: short description` (conventional commits style).
 - `docs:` — documentation only
 
 ```bash
-git add shooter.html
+git add index.html
 git commit -m "feat: describe what changed and why"
 git push
 ```
 
 Always push immediately after committing — a local-only commit is not a safe save point.
+
+## GitHub Pages
+
+Live URLs (auto-deployed on every push to `master`):
+- **https://weaponsforge.github.io/claude-pixel-storm** — Pixel Storm shooter (`index.html`)
+- **https://weaponsforge.github.io/claude-pixel-storm/tictactoe.html** — Tic-Tac-Toe
+
+Deployment is handled by `.github/workflows/deploy.yml` using the official GitHub Pages Actions (`actions/deploy-pages`). The workflow runs on every push to `master` and can also be triggered manually from the GitHub Actions tab. No build step — the repo root is uploaded as-is.
