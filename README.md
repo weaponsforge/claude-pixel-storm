@@ -1,6 +1,6 @@
 ## claude-pixel-storm
 
-Simple game project built for testing using Claude Code using this [beginner-friendly tutorial](https://www.youtube.com/watch?v=ntDIxaeo3Wg).<br>
+Simple game project built for testing building with Claude Code using this [beginner-friendly tutorial](https://www.youtube.com/watch?v=ntDIxaeo3Wg).<br>
 Detailed project information is available in the [CLAUDE.md](/CLAUDE.md) file.
 
 > [!TIP]
