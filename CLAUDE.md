@@ -106,10 +106,19 @@ Append an object to `LEVELS`:
 
 Remote: `https://github.com/weaponsforge/claude-pixel-storm`
 
-Commit convention used in this repo: `type: short description` (conventional commits style).
+**Commit and push after every meaningful unit of work** — a working feature, a bug fix, a visual improvement. Never accumulate multiple logical changes into one commit, and never leave completed work uncommitted. This ensures the project can always be rolled back to a known-good state.
+
+Commit convention: `type: short description` (conventional commits style).
 - `feat:` — new gameplay feature
 - `fix:` — bug fix
 - `refactor:` — restructuring without behavior change
 - `polish:` — visual/audio improvements
+- `docs:` — documentation only
 
-Always commit `shooter.html` as the single deliverable. Push to `origin/master` after each meaningful change.
+```bash
+git add shooter.html
+git commit -m "feat: describe what changed and why"
+git push
+```
+
+Always push immediately after committing — a local-only commit is not a safe save point.
